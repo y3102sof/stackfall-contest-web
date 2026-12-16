@@ -14,6 +14,10 @@ STACKFALL — Credits & Open Licenses
    Source: ElevenLabs Free Gaming Music Samples (https://elevenlabs.io/music/gaming)
    Terms: Royalty-free with no copyright claimed, free for use in projects.
 
+   - "Gatefall" (gate encounter)
+   Original score synthesized in code for Stackfall.
+   Gameplay sound effects are synthesized in Godot.
+
 ========================================================================
 Noto Sans KR | SIL Open Font License 1.1
 https://raw.githubusercontent.com/google/fonts/main/ofl/notosanskr/OFL.txt
